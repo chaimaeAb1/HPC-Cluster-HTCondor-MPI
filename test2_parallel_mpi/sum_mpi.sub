@@ -1,0 +1,21 @@
+Universe   = vanilla
+Executable = run_mpi.sh
+Output     = sum_mpi.out
+Error      = sum_mpi.err
+Log        = sum_mpi.log
+
+# Exécuter sur le master
+requirements = (Machine == "condor-master")
+
+request_cpus   = 1
+request_memory = 256MB
+
+# Transférer les clés depuis le répertoire local
+transfer_input_files = run_mpi.sh, sum_parallel, id_ed25519, id_ed25519.pub
+should_transfer_files = YES
+when_to_transfer_output = ON_EXIT
+
+# Variables d'environnement
+environment = "PATH=/usr/bin:/bin:/usr/local/bin"
+
+Queue

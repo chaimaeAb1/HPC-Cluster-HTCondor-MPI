@@ -1,0 +1,19 @@
+Universe   = vanilla
+Executable = run_mpi_csv.sh
+Output     = csv_mpi.out
+Error      = csv_mpi.err
+Log        = csv_mpi.log
+
+requirements = (Machine == "condor-master")
+
+request_cpus   = 1
+request_memory = 512MB
+
+# Ne transférer QUE les fichiers essentiels (pas les CSV)
+transfer_input_files = run_mpi_csv.sh, process_csv_mpi, id_ed25519, id_ed25519.pub
+should_transfer_files = YES
+when_to_transfer_output = ON_EXIT
+
+environment = "PATH=/usr/bin:/bin:/usr/local/bin"
+
+Queue

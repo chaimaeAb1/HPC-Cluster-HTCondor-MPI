@@ -1,0 +1,3 @@
+hpc@condor-master slots=4
+hpc@condor-slave1 slots=2
+hpc@condor-slave2 slots=2

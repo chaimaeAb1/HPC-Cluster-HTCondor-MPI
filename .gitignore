@@ -1,0 +1,29 @@
+# Binaires compilés
+sum_sequential
+sum_parallel
+process_csv_mpi
+*.exe
+*.o
+
+# Logs et sorties HTCondor
+*.log
+*.err
+*.out
+sum_*.out
+csv_*.out
+
+# Fichiers de données lourds
+*.csv
+*.zip
+archive.zip
+chunk_*.csv
+cybersecurity_attacks*.csv
+
+# Clés SSH privées
+id_ed25519
+id_ed25519.pub
+
+# Autres fichiers temporaires
+.DS_Store
+Thumbs.db
+old_chunks/

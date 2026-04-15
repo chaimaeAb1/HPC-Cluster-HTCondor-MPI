@@ -1,0 +1,2 @@
+hpc@condor-slave1 slots=2
+hpc@condor-slave2 slots=2

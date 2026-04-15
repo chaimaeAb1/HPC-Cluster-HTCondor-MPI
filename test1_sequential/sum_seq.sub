@@ -1,0 +1,12 @@
+# Fichier de soumission pour le test séquentiel
+Universe = vanilla
+Executable = sum_sequential
+Output = sum_seq.out
+Error = sum_seq.err
+Log = sum_seq.log
+
+# Demander des ressources
+request_cpus = 1
+request_memory = 100MB
+
+Queue
